@@ -8,16 +8,12 @@ I am going to make everything from scratch, completely independent of any librar
 
 ## Building
 
-### macOS
+macOS and Linux:
 
 ```cmd
-mkdir build
-cd build
-cmake ..
 make
-./garden
+make run
 ```
-### Linux
 
-You might need to install X11 first:
+On Linux you might need to install X11 first:
 ```sudo apt-get install libx11-dev```
